@@ -1,0 +1,79 @@
+.hero-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.hero-list-panel,
+.hero-detail-panel {
+  background: #f7f9fb;
+  border: 1px solid #dbe4ee;
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.label-text {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.hero-input {
+  width: 100%;
+  max-width: 320px;
+  padding: 10px 12px;
+  border: 1px solid #b7c3d0;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.helper-text {
+  color: #4b5b6b;
+  margin-bottom: 18px;
+}
+
+.heroes {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+.heroes li {
+  cursor: pointer;
+  position: relative;
+  left: 0;
+  background-color: #eef4fa;
+  margin: 8px 0;
+  padding: 10px 14px;
+  border-radius: 8px;
+  transition: 0.2s ease;
+}
+
+.heroes li:hover {
+  color: #1b3a57;
+  background-color: #ddeaf7;
+  left: 4px;
+}
+
+.heroes li.selected {
+  background-color: #cfe3f8;
+  color: #1b3a57;
+}
+
+.badge {
+  display: inline-block;
+  font-size: small;
+  color: white;
+  padding: 8px 10px;
+  background-color: #405f7a;
+  line-height: 1em;
+  border-radius: 999px;
+  margin-right: 10px;
+}
+
+@media (max-width: 768px) {
+  .hero-layout {
+    grid-template-columns: 1fr;
+  }
+}

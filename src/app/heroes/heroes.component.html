@@ -1,0 +1,27 @@
+<section class="hero-layout">
+  <div class="hero-list-panel">
+    <h2>My Heroes</h2>
+
+    <label for="heroInput" class="label-text">Try the custom directive:</label>
+    <input
+      id="heroInput"
+      type="text"
+      [(ngModel)]="sampleText"
+      inputFormat
+      placeholder="Type text and click away"
+      class="hero-input"
+    />
+    <p class="helper-text">Blur event output: {{ sampleText }}</p>
+
+    <ul class="heroes">
+      <li *ngFor="let hero of heroes" (click)="onSelect(hero)" [class.selected]="hero === selectedHero">
+        <span class="badge">{{ hero.id }}</span>
+        {{ hero.name | removeSpaces }}
+      </li>
+    </ul>
+  </div>
+
+  <div class="hero-detail-panel" *ngIf="selectedHero">
+    <app-hero-detail [hero]="selectedHero"></app-hero-detail>
+  </div>
+</section>

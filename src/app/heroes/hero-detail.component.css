@@ -1,0 +1,22 @@
+.field-label {
+  font-weight: 700;
+  color: #34495e;
+}
+
+.edit-block {
+  margin-top: 14px;
+}
+
+input {
+  display: block;
+  margin-top: 8px;
+  width: 100%;
+  max-width: 280px;
+  padding: 10px 12px;
+  border: 1px solid #b7c3d0;
+  border-radius: 8px;
+}
+
+.preview-text {
+  margin-top: 14px;
+}
